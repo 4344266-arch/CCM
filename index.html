@@ -6,31 +6,39 @@
 <title>Финансовый порядок для подрядчика — Санкт-Петербург</title>
 <meta name="description" content="Платёжный календарь, реестр долгов и понятная картина денег для небольших строительных и ремонтных компаний Санкт-Петербурга.">
 <style>
-:root{--ink:#1d2433;--muted:#5d677a;--accent:#1f6f5c;--accent2:#e8f3ef;--bg:#fafaf7;--line:#e3e5e8}
+:root{--ink:#1d2433;--muted:#5d677a;--accent:#1f6f5c;--accent2:#e8f3ef;--bg:#fafaf7;--line:#e3e5e8;--navy:#14304f;--gold:#f2b880}
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{padding:18px 0;border-bottom:1px solid var(--line)}
+header{padding:18px 0;background:var(--navy);color:#fff}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.logo{font-weight:700}
-.tel{color:var(--accent);font-weight:600;text-decoration:none}
-.hero{padding:64px 0 48px}
+.logo{font-weight:700;letter-spacing:.2px}
+.tel{color:var(--gold);font-weight:600;text-decoration:none}
+.hero-bg{background:linear-gradient(rgba(20,48,79,.78),rgba(20,48,79,.58)),url(IMG_8435.jpeg) center/cover no-repeat;background-color:var(--navy);color:#fff}
+.hero{padding:96px 20px 96px}
 h1{font-size:clamp(28px,5vw,46px);line-height:1.15;margin:0 0 18px}
-.lead{font-size:19px;color:var(--muted);max-width:680px}
+.lead{font-size:19px;color:rgba(255,255,255,.92);max-width:680px}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:14px 26px;border-radius:10px;text-decoration:none;font-weight:600;margin:22px 10px 0 0}
+.hero .btn{background:var(--gold);color:#14304f}
 .btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent)}
 section{padding:44px 0}
 h2{font-size:28px;margin:0 0 22px}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--gold);margin-top:10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 2px 10px rgba(20,48,79,.06)}
 .card h3{margin:0 0 8px;font-size:19px}
 .price{font-size:26px;font-weight:700;color:var(--accent);margin:8px 0}
 .card ul{padding-left:18px;margin:10px 0 0;color:var(--muted)}
 .alt{background:var(--accent2)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.gallery img{display:block;width:100%;height:220px;object-fit:cover;border-radius:12px;box-shadow:0 2px 10px rgba(20,48,79,.12)}
+.gallery img:first-child{grid-column:span 2}
+@media(max-width:600px){.gallery img:first-child{grid-column:auto}.hero{padding:64px 20px}}
 ol.steps{padding-left:20px}
 ol.steps li{margin-bottom:10px}
 .note{font-size:14px;color:var(--muted);max-width:760px}
-footer{padding:30px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer{padding:30px 0;background:var(--navy);color:rgba(255,255,255,.75);font-size:14px}
+footer a{color:var(--gold)}
 </style>
 </head>
 <body>
@@ -39,10 +47,12 @@ footer{padding:30px 0;border-top:1px solid var(--line);font-size:14px;color:var(
 <a class="tel" href="tel:+79190343101">+7 (919) 034-31-01</a>
 </div></header>
 
+<div class="hero-bg">
 <div class="wrap hero">
 <h1>Куда уходят деньги вашей строительной компании — и сколько действительно свободно</h1>
 <p class="lead">Собираю из выписок и документов понятную картину: кто вам должен, кому должны вы, какие платежи впереди. Для небольших подрядчиков и ремонтных бригад в Санкт-Петербурге.</p>
 <a class="btn" href="#contact">Обсудить мою ситуацию</a>
+</div>
 </div>
 
 <section class="alt"><div class="wrap">
@@ -71,6 +81,16 @@ footer{padding:30px 0;border-top:1px solid var(--line);font-size:14px;color:var(
 </div></section>
 
 <section class="alt"><div class="wrap">
+<h2>Работаю в Санкт-Петербурге</h2>
+<div class="gallery">
+<img src="IMG_8436.webp" alt="Фото Санкт-Петербурга" loading="lazy">
+<img src="IMG_8437.jpeg" alt="Фото Санкт-Петербурга" loading="lazy">
+<img src="IMG_8438.jpeg" alt="Фото Санкт-Петербурга" loading="lazy">
+<img src="IMG_8439.jpeg" alt="Фото Санкт-Петербурга" loading="lazy">
+<img src="IMG_8440.jpeg" alt="Фото Санкт-Петербурга" loading="lazy">
+</div></div></section>
+
+<section><div class="wrap">
 <h2>Как это происходит</h2>
 <ol class="steps">
 <li><b>Знакомство (20–30 минут).</b> Вы рассказываете, как сейчас устроены деньги в компании.</li>
@@ -79,7 +99,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);font-size:14px;color:var(
 <li><b>Встреча с результатом.</b> Показываю выводы простым языком и обучаю пользоваться таблицами.</li>
 </ol></div></section>
 
-<section><div class="wrap">
+<section class="alt"><div class="wrap">
 <h2>Важно знать</h2>
 <ul>
 <li>Я не заменяю бухгалтера, юриста и налогового консультанта. Налоговые и правовые вопросы согласуются с профильным специалистом.</li>
@@ -88,7 +108,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);font-size:14px;color:var(
 <li>Не обещаю «снижения налогов» и сверхрезультатов — только порядок и понятную картину.</li>
 </ul></div></section>
 
-<section class="alt" id="contact"><div class="wrap">
+<section id="contact"><div class="wrap">
 <h2>Свяжитесь со мной</h2>
 <p>Позвоните или напишите — коротко расскажите о компании, и мы договоримся о первой встрече.</p>
 <a class="btn" href="tel:+79190343101">Позвонить +7 (919) 034-31-01</a>
@@ -97,7 +117,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);font-size:14px;color:var(
 
 <footer><div class="wrap">
 ООО «Сервисстрой-М» · ОГРН 1267800036437 · ИНН 7811815857<br>
-Генеральный директор Александр Жуков · Санкт-Петербург · +7 (919) 034-31-01 · 1306807@gmail.com<br>
+Генеральный директор Александр Жуков · Санкт-Петербург · +7 (919) 034-31-01 · <a href="mailto:1306807@gmail.com">1306807@gmail.com</a><br>
 Информация на сайте не является публичной офертой.
 </div></footer>
 </body>
